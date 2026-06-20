@@ -382,8 +382,7 @@ section {
   position: relative;
   overflow: visible;
   min-height: 600px;
-  display: flex;
-  align-items: center;
+  display: block;
 }
 
 .hero-overlay-gradient {
