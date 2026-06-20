@@ -141,13 +141,6 @@ export default function Hero({ onExploreClick, onCalculatorClick }) {
               <Briefcase size={16} style={{ color: '#ff9800' }} />
               Packages
             </button>
-            <button 
-              onClick={() => setActiveTab('activities')} 
-              className={`search-tab ${activeTab === 'activities' ? 'active' : ''}`}
-            >
-              <Activity size={16} style={{ color: '#9c27b0' }} />
-              Activities
-            </button>
           </div>
 
           {/* Input Fields Row */}

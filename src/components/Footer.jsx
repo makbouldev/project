@@ -32,104 +32,106 @@ const YoutubeIcon = () => (
 export default function Footer({ onNavClick }) {
   return (
     <footer style={{ backgroundColor: '#ffffff', borderTop: '1px solid rgba(0, 0, 0, 0.06)', paddingTop: '80px', paddingBottom: '32px' }}>
-      <div 
-        style={{
-          display: 'grid',
-          gridTemplateColumns: '1.3fr repeat(4, 0.9fr)',
-          gap: '30px',
-          paddingBottom: '48px'
-        }} 
-        className="footer-grid-container"
-      >
-        {/* Column 1: Brand Info */}
-        <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <div 
-            onClick={() => onNavClick('root')} 
-            className="nav-logo"
-            style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
-          >
-            <img src={logoImg} alt="Travelora Logo" style={{ width: '32px', height: '32px' }} />
-            <div style={{ display: 'flex', flexDirection: 'column' }}>
-              <span style={{ fontSize: '1.25rem', fontWeight: '800', color: 'var(--bg-dark-blue)', lineHeight: '1.1' }}>Travelora</span>
-              <span style={{ fontSize: '0.65rem', fontWeight: '600', color: 'var(--text-muted)' }}>Explore More. Worry Less.</span>
+      <div className="container">
+        <div 
+          style={{
+            display: 'grid',
+            gridTemplateColumns: '1.3fr repeat(4, 0.9fr)',
+            gap: '30px',
+            paddingBottom: '48px'
+          }} 
+          className="footer-grid-container"
+        >
+          {/* Column 1: Brand Info */}
+          <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <div 
+              onClick={() => onNavClick('root')} 
+              className="nav-logo"
+              style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
+            >
+              <img src={logoImg} alt="Travelora Logo" style={{ width: '32px', height: '32px' }} />
+              <div style={{ display: 'flex', flexDirection: 'column' }}>
+                <span style={{ fontSize: '1.25rem', fontWeight: '800', color: 'var(--bg-dark-blue)', lineHeight: '1.1' }}>Travelora</span>
+                <span style={{ fontSize: '0.65rem', fontWeight: '600', color: 'var(--text-muted)' }}>Explore More. Worry Less.</span>
+              </div>
+            </div>
+            <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: '1.5', maxWidth: '240px' }}>
+              Your trusted travel partner for unforgettable journeys.
+            </p>
+            
+            {/* Social Icons Row */}
+            <div style={{ display: 'flex', gap: '10px', marginTop: '8px' }}>
+              <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
+                <FacebookIcon />
+              </a>
+              <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
+                <InstagramIcon />
+              </a>
+              <a href="https://twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
+                <TwitterIcon />
+              </a>
+              <a href="https://youtube.com" aria-label="YouTube" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
+                <YoutubeIcon />
+              </a>
             </div>
           </div>
-          <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: '1.5', maxWidth: '240px' }}>
-            Your trusted travel partner for unforgettable journeys.
-          </p>
-          
-          {/* Social Icons Row */}
-          <div style={{ display: 'flex', gap: '10px', marginTop: '8px' }}>
-            <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
-              <FacebookIcon />
-            </a>
-            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
-              <InstagramIcon />
-            </a>
-            <a href="https://twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
-              <TwitterIcon />
-            </a>
-            <a href="https://youtube.com" aria-label="YouTube" target="_blank" rel="noopener noreferrer" className="social-circle-btn">
-              <YoutubeIcon />
-            </a>
+
+          {/* Column 2: Company */}
+          <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Company</h4>
+            <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+              <li><button onClick={() => onNavClick('root')}>About Us</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>Careers</button></li>
+              <li><button onClick={() => onNavClick('testimonials')}>Blog</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>Press</button></li>
+              <li><button onClick={() => onNavClick('testimonials')}>Contact Us</button></li>
+            </ul>
           </div>
-        </div>
 
-        {/* Column 2: Company */}
-        <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Company</h4>
-          <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <li><button onClick={() => onNavClick('root')}>About Us</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>Careers</button></li>
-            <li><button onClick={() => onNavClick('testimonials')}>Blog</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>Press</button></li>
-            <li><button onClick={() => onNavClick('testimonials')}>Contact Us</button></li>
-          </ul>
-        </div>
+          {/* Column 3: Support */}
+          <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Support</h4>
+            <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+              <li><button onClick={() => onNavClick('calculator')}>FAQs</button></li>
+              <li><button onClick={() => onNavClick('calculator')}>Booking Help</button></li>
+              <li><button onClick={() => onNavClick('calculator')}>Returns</button></li>
+              <li><button onClick={() => onNavClick('calculator')}>Privacy Policy</button></li>
+              <li><button onClick={() => onNavClick('calculator')}>Terms & Conditions</button></li>
+            </ul>
+          </div>
 
-        {/* Column 3: Support */}
-        <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Support</h4>
-          <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <li><button onClick={() => onNavClick('calculator')}>FAQs</button></li>
-            <li><button onClick={() => onNavClick('calculator')}>Booking Help</button></li>
-            <li><button onClick={() => onNavClick('calculator')}>Returns</button></li>
-            <li><button onClick={() => onNavClick('calculator')}>Privacy Policy</button></li>
-            <li><button onClick={() => onNavClick('calculator')}>Terms & Conditions</button></li>
-          </ul>
-        </div>
+          {/* Column 4: Top Destinations */}
+          <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Top Destinations</h4>
+            <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+              <li><button onClick={() => onNavClick('catalog')}>Europe</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>Asia</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>Africa</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>America</button></li>
+              <li><button onClick={() => onNavClick('catalog')}>Australia</button></li>
+            </ul>
+          </div>
 
-        {/* Column 4: Top Destinations */}
-        <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Top Destinations</h4>
-          <ul className="footer-links" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <li><button onClick={() => onNavClick('catalog')}>Europe</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>Asia</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>Africa</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>America</button></li>
-            <li><button onClick={() => onNavClick('catalog')}>Australia</button></li>
-          </ul>
-        </div>
+          {/* Column 5: Contact Us */}
+          <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+            <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Contact Us</h4>
+            <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '12px', padding: 0, margin: 0 }}>
+              <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                <Phone size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
+                <span>+1 (800) 123-4567</span>
+              </li>
+              <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                <Mail size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
+                <span>info@travelora.com</span>
+              </li>
+              <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                <MapPin size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
+                <span>New York, USA</span>
+              </li>
+            </ul>
+          </div>
 
-        {/* Column 5: Contact Us */}
-        <div className="footer-col" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <h4 className="footer-title" style={{ fontSize: '0.88rem', fontWeight: '700', color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Contact Us</h4>
-          <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '12px', padding: 0, margin: 0 }}>
-            <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-              <Phone size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
-              <span>+1 (800) 123-4567</span>
-            </li>
-            <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-              <Mail size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
-              <span>info@travelora.com</span>
-            </li>
-            <li style={{ display: 'flex', gap: '8px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-              <MapPin size={14} style={{ color: 'var(--primary)', flexShrink: 0, marginTop: '3px' }} />
-              <span>New York, USA</span>
-            </li>
-          </ul>
         </div>
-
       </div>
 
       {/* Copyright Credits */}

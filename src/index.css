@@ -1914,10 +1914,11 @@ section {
     margin: 20px auto 0;
   }
   .search-panel-container {
-    position: static;
+    position: relative;
+    z-index: 15;
     transform: none;
     margin-top: 40px;
-    padding: 0;
+    padding: 0 16px;
   }
   .search-fields-row {
     grid-template-columns: 1fr;
@@ -1941,6 +1942,17 @@ section {
   }
   .deals-grid {
     grid-template-columns: 1fr;
+  }
+  .search-tabs {
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-left: 0;
+    justify-content: space-between;
+  }
+  .search-tab {
+    padding: 10px 8px;
+    font-size: 0.78rem;
+    gap: 4px;
   }
 }
 
